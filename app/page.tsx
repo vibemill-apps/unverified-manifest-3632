@@ -5,7 +5,7 @@ export default function Home() {
   return (
     <div className="space-y-10">
       {/* Header */}
-      <header className="text-center space-y-2 py-8">
+      <header className="text-center space-y-2 py-7">
         <h1 className="text-4xl font-bold tracking-tight text-gray-900 dark:text-white">
           {title}
         </h1>
